@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+
+    <script>
+        function validateLogin() {
+            var email = document.getElementById("email").value;
+            var pass = document.getElementById("pass").value;
+
+            if (email == "" || pass == "") {
+                alert("Please fill all fields!");
+                return false;
+            }
+
+        
+            if (email == "admin@gmail.com" && pass == "123456") {
+                alert("Login Successful!");
+                return true;
+            } else {
+                alert("Invalid Email or Password!");
+                return false;
+            }
+        }
+    </script>
+</head>
+
+<body>
+
+<h1>Login Form</h1>
+
+<form onsubmit="return validateLogin()">
+    Email:<br>
+    <input type="email" id="email"><br><br>
+
+    Password:<br>
+    <input type="password" id="pass"><br><br>
+
+    <input type="submit" value="Login">
+</form>
+
+</body>
+</html>
